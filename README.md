@@ -75,7 +75,7 @@ Different models can fit the same observations yet imply different mechanisms or
 ## State-space and sequence models
 
 - **Kalman filtering** - Formulates linear filtering through state transitions and recursive error-covariance updates. Treats stationary and nonstationary prediction problems in a common framework. [Kalman 1960](<https://doi.org/10.1115/1.3662552> "A New Approach to Linear Filtering and Prediction Problems; Journal of Basic Engineering").
-- **Dynamic time warping** - Aligns sequences by optimizing a nonlinear time-warping path with dynamic programming. Sakoe-Chiba studies path constraints for spoken-word matching; this is an alignment method, not a forecasting model. [Sakoe and Chiba 1978](<https://doi.org/10.1109/TASSP.1978.1163055> "Dynamic programming algorithm optimization for spoken word recognition; IEEE Trans. Acoust., Speech, Signal Process.").
+- **Sequence alignment** - See [Audio and Speech](https://mlpapers.org/audio/#alignment-and-speech-recognition) for dynamic time warping and spoken-word alignment.
 - **Hidden Markov models** - Rabiner reviews Markov models with hidden states and probabilistic observations, with applications to speech recognition. A reference for the model's statistical structure and inference problems. [Rabiner 1989](<https://doi.org/10.1109/5.18626> "A tutorial on hidden Markov models and selected applications in speech recognition; Proc. IEEE").
     - **Infinite HMM** - Uses Dirichlet processes to extend HMMs to countably many possible hidden states, integrating out transition parameters rather than fixing a finite state count in advance. [Beal et al. 2001](<https://papers.nips.cc/paper/1956-the-infinite-hidden-markov-model.pdf> "The Infinite Hidden Markov Model; NeurIPS").
 
