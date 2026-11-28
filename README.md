@@ -32,6 +32,7 @@ Different models can fit the same observations yet imply different mechanisms or
     - **DeepSurv** - Uses a neural network for the risk function in a Cox proportional-hazards model, allowing nonlinear covariate interactions in survival prediction. [Katzman et al. 2018](<https://arxiv.org/abs/1606.00931> "DeepSurv: Personalized Treatment Recommender System Using A Cox Proportional Hazards Deep Neural Network; BMC Med Res Methodol").
 - **Distributional ensembles** - See [Ensemble Learning](https://mlpapers.org/ensemble-learning/#distributional-prediction-and-statistical-estimation) for quantile regression forests and NGBoost.
 - **Treatment effects** - See [Causal Inference](https://mlpapers.org/causal-inference/#treatment-effect-estimation-with-machine-learning) for heterogeneous effects and meta-learners.
+- **Survival model selection** - Across 49 datasets, choosing deep and tree models by integrated Brier score improves probability estimates with little ranking loss versus C-index selection. Heavy censoring masks miscalibration in D-calibration and X-CAL. [Dening et al. 2026](<https://arxiv.org/abs/2611.24837v1> "What Survival Benchmarks Don't Tell You: Impact of Model Selection and Dataset Regimes; arXiv").
 
 ## Flexible predictors
 
